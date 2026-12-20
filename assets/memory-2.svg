@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Warm cafe table with two latte cups, a rose, and fairy lights outside a rainy window">
+  <defs>
+    <linearGradient id="cafeWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c0f1b"/>
+      <stop offset="55%" stop-color="#2e1828"/>
+      <stop offset="100%" stop-color="#170b14"/>
+    </linearGradient>
+    <linearGradient id="windowSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#161430"/>
+      <stop offset="60%" stop-color="#3a2142"/>
+      <stop offset="100%" stop-color="#703651"/>
+    </linearGradient>
+    <radialGradient id="bokehGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe7a8" stop-opacity="0.92"/>
+      <stop offset="50%" stop-color="#f7ae68" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#f7ae68" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bokehRose" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffc2d1" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#e36d8d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="woodTable" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e2a25"/>
+      <stop offset="45%" stop-color="#361a18"/>
+      <stop offset="100%" stop-color="#1d0d0d"/>
+    </linearGradient>
+    <linearGradient id="cupShade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f7e8dc"/>
+      <stop offset="65%" stop-color="#fff8f2"/>
+      <stop offset="100%" stop-color="#d7b9ab"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#cafeWall)"/>
+
+  <!-- Arched Window -->
+  <path d="M125 635 L125 270 A275 245 0 0 1 675 270 L675 635 Z" fill="url(#windowSky)"/>
+
+  <!-- Bokeh Lights Outside -->
+  <circle cx="235" cy="295" r="55" fill="url(#bokehGold)"/>
+  <circle cx="330" cy="240" r="40" fill="url(#bokehRose)"/>
+  <circle cx="435" cy="215" r="58" fill="url(#bokehGold)"/>
+  <circle cx="555" cy="260" r="48" fill="url(#bokehRose)"/>
+  <circle cx="205" cy="435" r="44" fill="url(#bokehRose)"/>
+  <circle cx="360" cy="390" r="65" fill="url(#bokehGold)"/>
+  <circle cx="510" cy="425" r="52" fill="url(#bokehGold)"/>
+  <circle cx="600" cy="370" r="36" fill="url(#bokehRose)"/>
+
+  <!-- Raindrops & Streaks on Window -->
+  <g stroke="#ffffff" stroke-opacity="0.22" stroke-linecap="round">
+    <line x1="210" y1="180" x2="205" y2="250" stroke-width="2"/>
+    <line x1="280" y1="220" x2="274" y2="305" stroke-width="1.8"/>
+    <line x1="410" y1="145" x2="404" y2="235" stroke-width="2.2"/>
+    <line x1="510" y1="200" x2="505" y2="290" stroke-width="1.8"/>
+    <line x1="595" y1="265" x2="590" y2="355" stroke-width="2"/>
+    <line x1="340" y1="340" x2="336" y2="430" stroke-width="1.5"/>
+  </g>
+
+  <!-- Window Frame Panes -->
+  <path d="M125 635 L125 270 A275 245 0 0 1 675 270 L675 635 Z" fill="none" stroke="#22101a" stroke-width="18"/>
+  <line x1="400" y1="26" x2="400" y2="635" stroke="#22101a" stroke-width="12"/>
+  <line x1="125" y1="420" x2="675" y2="420" stroke="#22101a" stroke-width="12"/>
+
+  <!-- Cafe Wooden Table -->
+  <path d="M0 625 L800 625 L800 1000 L0 1000 Z" fill="url(#woodTable)"/>
+  <ellipse cx="400" cy="760" rx="340" ry="120" fill="#ffb87a" opacity="0.09"/>
+
+  <!-- Open Linen Notebook -->
+  <g transform="translate(115, 760) rotate(-9)">
+    <rect x="0" y="0" width="290" height="190" rx="8" fill="#5e3139"/>
+    <rect x="10" y="8" width="132" height="174" rx="4" fill="#fdf4ea"/>
+    <rect x="148" y="8" width="132" height="174" rx="4" fill="#f7eadc"/>
+    <g stroke="#b98f96" stroke-width="2" opacity="0.55">
+      <line x1="26" y1="38" x2="120" y2="38"/><line x1="26" y1="58" x2="112" y2="58"/>
+      <line x1="26" y1="78" x2="124" y2="78"/><line x1="26" y1="98" x2="96" y2="98"/>
+      <line x1="164" y1="44" x2="262" y2="44"/><line x1="164" y1="64" x2="245" y2="64"/>
+    </g>
+    <!-- Little drawn heart in journal -->
+    <path d="M214 118 C214 110 202 108 202 118 C202 126 214 134 214 134 C214 134 226 126 226 118 C226 108 214 110 214 118 Z" fill="#d96b86"/>
+  </g>
+
+  <!-- Left Latte Cup + Saucer -->
+  <g transform="translate(275, 650)">
+    <ellipse cx="0" cy="68" rx="92" ry="24" fill="#230f10" opacity="0.45"/>
+    <ellipse cx="0" cy="62" rx="86" ry="22" fill="#efe0d4"/>
+    <ellipse cx="0" cy="59" rx="68" ry="16" fill="#d4beae"/>
+    <!-- Cup Body -->
+    <path d="M-58 -8 C-56 48 -32 62 0 62 C32 62 56 48 58 -8 Z" fill="url(#cupShade)"/>
+    <path d="M56 4 C82 2 84 36 52 38" fill="none" stroke="#efe0d4" stroke-width="11" stroke-linecap="round"/>
+    <!-- Coffee & Foam Heart -->
+    <ellipse cx="0" cy="-8" rx="58" ry="18" fill="#efe0d4"/>
+    <ellipse cx="0" cy="-8" rx="52" ry="14.5" fill="#9d6346"/>
+    <path d="M0 -4 C-3 -12 -18 -13 -18 -3 C-18 4 0 11 0 11 C0 11 18 4 18 -3 C18 -13 3 -12 0 -4 Z" fill="#fff3e6" transform="scale(0.95)"/>
+  </g>
+
+  <!-- Right Latte Cup + Saucer -->
+  <g transform="translate(530, 680)">
+    <ellipse cx="0" cy="70" rx="96" ry="25" fill="#230f10" opacity="0.45"/>
+    <ellipse cx="0" cy="64" rx="90" ry="23" fill="#efe0d4"/>
+    <ellipse cx="0" cy="61" rx="70" ry="17" fill="#d4beae"/>
+    <path d="M-60 -8 C-58 50 -33 64 0 64 C33 64 58 50 60 -8 Z" fill="url(#cupShade)"/>
+    <path d="M-58 6 C-86 4 -88 38 -54 40" fill="none" stroke="#efe0d4" stroke-width="11" stroke-linecap="round"/>
+    <ellipse cx="0" cy="-8" rx="60" ry="19" fill="#efe0d4"/>
+    <ellipse cx="0" cy="-8" rx="54" ry="15" fill="#92583d"/>
+    <path d="M0 -4 C-3 -12 -18 -13 -18 -3 C-18 4 0 11 0 11 C0 11 18 4 18 -3 C18 -13 3 -12 0 -4 Z" fill="#fff3e6" transform="scale(0.95)"/>
+  </g>
+
+  <!-- Curling Steam Wisps -->
+  <g fill="none" stroke="#fff4e6" stroke-width="3" stroke-linecap="round" opacity="0.34">
+    <path d="M265 612 Q248 575 274 542 Q294 514 276 485"/>
+    <path d="M292 605 Q310 572 288 538"/>
+    <path d="M520 640 Q502 602 528 566 Q548 536 526 504"/>
+    <path d="M548 632 Q566 598 544 562"/>
+  </g>
+
+  <!-- Single Blush Rose Resting on Table -->
+  <g transform="translate(565, 835) rotate(18)">
+    <path d="M-110 20 Q-20 8 40 2" stroke="#426b4e" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M-38 12 Q-62 -10 -78 6 Q-55 24 -38 12 Z" fill="#4f7c5b"/>
+    <circle cx="48" cy="0" r="24" fill="#d96b88"/>
+    <circle cx="44" cy="-4" r="18" fill="#ee8da6"/>
+    <circle cx="52" cy="2" r="13" fill="#f7b2c3"/>
+    <path d="M44 -4 C50 -12 60 -4 52 4 C46 10 38 2 44 -4 Z" fill="#ffd9e2"/>
+  </g>
+</svg>

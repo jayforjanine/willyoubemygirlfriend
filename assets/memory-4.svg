@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Two hands reaching together beneath falling cherry blossoms and golden fireflies under moonlight">
+  <defs>
+    <linearGradient id="sky4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b081b"/>
+      <stop offset="50%" stop-color="#22143a"/>
+      <stop offset="100%" stop-color="#4e2342"/>
+    </linearGradient>
+    <radialGradient id="fullMoon" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff8ea"/>
+      <stop offset="40%" stop-color="#f9d8c4" stop-opacity="0.88"/>
+      <stop offset="70%" stop-color="#f29cb5" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#f29cb5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="handsAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd59e" stop-opacity="0.65"/>
+      <stop offset="55%" stop-color="#f497b2" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f497b2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="handLeft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2c162b"/>
+      <stop offset="70%" stop-color="#693851"/>
+      <stop offset="100%" stop-color="#d49398"/>
+    </linearGradient>
+    <linearGradient id="handRight" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0%" stop-color="#2c162b"/>
+      <stop offset="70%" stop-color="#76405b"/>
+      <stop offset="100%" stop-color="#e3a6aa"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#sky4)"/>
+
+  <!-- Full Luminous Moon Backdrop -->
+  <circle cx="400" cy="400" r="290" fill="url(#fullMoon)"/>
+  <circle cx="400" cy="400" r="145" fill="#fff3e2" opacity="0.92"/>
+
+  <!-- Overarching Cherry Blossom Branches -->
+  <g stroke="#210d1b" stroke-linecap="round" fill="none">
+    <path d="M-20 130 Q175 185 335 125" stroke-width="14"/>
+    <path d="M160 158 Q250 220 315 245" stroke-width="7"/>
+    <path d="M820 165 Q635 215 470 155" stroke-width="13"/>
+    <path d="M645 190 Q560 248 495 270" stroke-width="6"/>
+  </g>
+
+  <!-- Blossom Clusters -->
+  <g fill="#f9c2d1" opacity="0.92">
+    <circle cx="95" cy="145" r="22"/><circle cx="135" cy="128" r="26"/><circle cx="185" cy="155" r="22"/>
+    <circle cx="240" cy="135" r="24"/><circle cx="295" cy="142" r="20"/><circle cx="265" cy="210" r="18"/>
+    <circle cx="715" cy="175" r="24"/><circle cx="660" cy="160" r="26"/><circle cx="605" cy="195" r="22"/>
+    <circle cx="540" cy="172" r="22"/><circle cx="515" cy="252" r="18"/><circle cx="475" cy="162" r="19"/>
+  </g>
+  <g fill="#ffe8ef">
+    <circle cx="135" cy="128" r="10"/><circle cx="240" cy="135" r="10"/>
+    <circle cx="660" cy="160" r="10"/><circle cx="540" cy="172" r="9"/>
+  </g>
+
+  <!-- Warm Aura Where Hands Meet -->
+  <circle cx="400" cy="595" r="215" fill="url(#handsAura)"/>
+
+  <!-- Left Hand Reaching Gracefully -->
+  <path d="M-20 675 L235 618 C275 608 312 588 345 574 C362 567 375 578 364 590 C346 608 320 618 360 606 C378 601 388 614 374 624 C354 636 330 644 370 634 C388 629 396 643 380 652 C355 664 335 669 362 664 C378 661 385 674 366 682 C332 695 288 702 248 696 L-20 778 Z" fill="url(#handLeft)"/>
+
+  <!-- Right Hand Reaching Gracefully -->
+  <path d="M820 645 L565 604 C525 596 485 575 452 562 C434 555 422 568 434 580 C454 598 480 606 436 598 C416 594 408 608 424 618 C446 630 468 636 426 630 C408 627 402 642 419 650 C442 660 466 663 438 662 C422 662 417 676 436 682 C472 693 518 694 558 684 L820 742 Z" fill="url(#handRight)"/>
+
+  <!-- Glowing Spark at Fingertips -->
+  <circle cx="399" cy="596" r="14" fill="#fff9e6" opacity="0.9"/>
+  <path d="M399 560 L404 591 L435 596 L404 601 L399 632 L394 601 L363 596 L394 591 Z" fill="#ffe7ad" opacity="0.88"/>
+
+  <!-- Drifting Cherry Blossom Petals & Fireflies -->
+  <g fill="#f9bdd0" opacity="0.85">
+    <ellipse cx="195" cy="340" rx="11" ry="6" transform="rotate(35 195 340)"/>
+    <ellipse cx="620" cy="365" rx="10" ry="5.5" transform="rotate(-28 620 365)"/>
+    <ellipse cx="320" cy="465" rx="9" ry="5" transform="rotate(52 320 465)"/>
+    <ellipse cx="515" cy="450" rx="10" ry="5.5" transform="rotate(-44 515 450)"/>
+    <ellipse cx="240" cy="795" rx="11" ry="6" transform="rotate(20 240 795)"/>
+    <ellipse cx="575" cy="835" rx="10" ry="5" transform="rotate(-35 575 835)"/>
+  </g>
+  <g fill="#ffe69f">
+    <circle cx="155" cy="505" r="3.2" opacity="0.85"/><circle cx="660" cy="495" r="3" opacity="0.8"/>
+    <circle cx="330" cy="790" r="3.4" opacity="0.9"/><circle cx="485" cy="770" r="2.8" opacity="0.75"/>
+    <circle cx="400" cy="870" r="3.5" opacity="0.88"/>
+  </g>
+</svg>

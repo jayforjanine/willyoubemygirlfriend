@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Two silhouettes watching glowing paper lanterns rise into a twilight sky">
+  <defs>
+    <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d081a"/>
+      <stop offset="48%" stop-color="#281337"/>
+      <stop offset="82%" stop-color="#622647"/>
+      <stop offset="100%" stop-color="#9e495e"/>
+    </linearGradient>
+    <radialGradient id="moonGlow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff4d6" stop-opacity="0.9"/>
+      <stop offset="35%" stop-color="#f7be85" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#f7be85" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lanternGlow" cx="50%" cy="55%" r="50%">
+      <stop offset="0%" stop-color="#fff9db"/>
+      <stop offset="40%" stop-color="#ffc163"/>
+      <stop offset="85%" stop-color="#df5d49"/>
+      <stop offset="100%" stop-color="#7c1d2e"/>
+    </radialGradient>
+    <radialGradient id="softHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffcf78" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffcf78" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#261332"/>
+      <stop offset="100%" stop-color="#13091d"/>
+    </linearGradient>
+    <linearGradient id="hillNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#160b21"/>
+      <stop offset="100%" stop-color="#090510"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#sky1)"/>
+
+  <!-- Stars -->
+  <g fill="#fff8e8" opacity="0.85">
+    <circle cx="95" cy="110" r="1.8"/><circle cx="165" cy="70" r="1.2"/><circle cx="240" cy="160" r="2"/>
+    <circle cx="320" cy="95" r="1.5"/><circle cx="480" cy="80" r="1.8"/><circle cx="560" cy="135" r="1.3"/>
+    <circle cx="670" cy="90" r="2.1"/><circle cx="725" cy="185" r="1.4"/><circle cx="120" cy="260" r="1.5"/>
+    <circle cx="290" cy="240" r="1.2"/><circle cx="430" cy="210" r="1.7"/><circle cx="615" cy="255" r="1.4"/>
+    <circle cx="745" cy="310" r="1.8"/><circle cx="65" cy="340" r="1.2"/><circle cx="520" cy="320" r="1.3"/>
+  </g>
+
+  <!-- Crescent Moon -->
+  <circle cx="620" cy="195" r="135" fill="url(#moonGlow1)"/>
+  <path d="M645 145 A52 52 0 1 0 645 245 A40 40 0 1 1 645 145 Z" fill="#fff3d1"/>
+
+  <!-- Distant Nebula Ribbons -->
+  <ellipse cx="260" cy="330" rx="280" ry="90" fill="#b4517f" opacity="0.16" transform="rotate(-12 260 330)"/>
+  <ellipse cx="520" cy="450" rx="300" ry="110" fill="#f09b79" opacity="0.14" transform="rotate(8 520 450)"/>
+
+  <!-- Floating Lanterns (Background to Foreground) -->
+  <g opacity="0.55">
+    <circle cx="180" cy="190" r="22" fill="url(#softHalo)"/>
+    <rect x="174" y="180" width="12" height="16" rx="4" fill="url(#lanternGlow)"/>
+    <circle cx="465" cy="160" r="24" fill="url(#softHalo)"/>
+    <rect x="458" y="149" width="14" height="18" rx="4" fill="url(#lanternGlow)"/>
+    <circle cx="310" cy="285" r="26" fill="url(#softHalo)"/>
+    <rect x="303" y="274" width="14" height="19" rx="5" fill="url(#lanternGlow)"/>
+    <circle cx="595" cy="340" r="24" fill="url(#softHalo)"/>
+    <rect x="588" y="330" width="13" height="18" rx="4" fill="url(#lanternGlow)"/>
+  </g>
+
+  <g opacity="0.82">
+    <circle cx="135" cy="430" r="46" fill="url(#softHalo)"/>
+    <path d="M120 412 Q135 404 150 412 L147 444 Q135 449 123 444 Z" fill="url(#lanternGlow)"/>
+    <circle cx="515" cy="385" r="42" fill="url(#softHalo)"/>
+    <path d="M502 368 Q515 360 528 368 L525 398 Q515 403 505 398 Z" fill="url(#lanternGlow)"/>
+    <circle cx="675" cy="470" r="48" fill="url(#softHalo)"/>
+    <path d="M660 450 Q675 442 690 450 L686 485 Q675 490 664 485 Z" fill="url(#lanternGlow)"/>
+  </g>
+
+  <!-- Hero Foreground Lanterns -->
+  <g>
+    <circle cx="350" cy="425" r="78" fill="url(#softHalo)"/>
+    <path d="M326 392 Q350 378 374 392 L369 448 Q350 456 331 448 Z" fill="url(#lanternGlow)"/>
+    <rect x="339" y="447" width="22" height="4" rx="2" fill="#4f1c1d"/>
+
+    <circle cx="245" cy="540" r="64" fill="url(#softHalo)"/>
+    <path d="M225 512 Q245 501 265 512 L261 558 Q245 565 229 558 Z" fill="url(#lanternGlow)"/>
+    <rect x="236" y="557" width="18" height="4" rx="2" fill="#4f1c1d"/>
+
+    <circle cx="475" cy="535" r="72" fill="url(#softHalo)"/>
+    <path d="M452 503 Q475 490 498 503 L493 555 Q475 562 457 555 Z" fill="url(#lanternGlow)"/>
+    <rect x="465" y="554" width="20" height="4" rx="2" fill="#4f1c1d"/>
+  </g>
+
+  <!-- Distant Hills -->
+  <path d="M0 730 Q220 650 460 725 T800 690 L800 1000 L0 1000 Z" fill="url(#hillFar)"/>
+
+  <!-- Foreground Hill -->
+  <path d="M0 785 Q260 705 530 770 T800 760 L800 1000 L0 1000 Z" fill="url(#hillNear)"/>
+
+  <!-- Two Silhouettes Sitting Close Watching the Sky -->
+  <g fill="#08040d">
+    <!-- Left figure -->
+    <circle cx="372" cy="706" r="19"/>
+    <path d="M350 728 C342 748 340 778 346 802 L396 802 C398 776 392 745 384 726 Z"/>
+    <!-- Right figure leaning softly toward left -->
+    <circle cx="422" cy="712" r="18"/>
+    <path d="M402 732 C394 750 394 780 398 804 L452 804 C450 776 442 748 432 730 Z"/>
+    <!-- Gentle shoulder contact & hair highlight -->
+    <path d="M407 716 Q424 702 436 720 Q442 740 434 754" fill="none" stroke="#c86b7f" stroke-width="2" opacity="0.55"/>
+  </g>
+
+  <!-- Soft Grass Blades & Fireflies -->
+  <g stroke="#2a1533" stroke-width="2.5" stroke-linecap="round">
+    <path d="M90 830 Q82 795 95 770"/><path d="M108 835 Q116 800 106 778"/>
+    <path d="M685 820 Q675 785 692 758"/><path d="M705 826 Q715 790 704 766"/>
+  </g>
+  <g fill="#ffe29a">
+    <circle cx="155" cy="720" r="3" opacity="0.8"/><circle cx="290" cy="680" r="2.4" opacity="0.7"/>
+    <circle cx="545" cy="690" r="3" opacity="0.85"/><circle cx="635" cy="740" r="2.2" opacity="0.65"/>
+  </g>
+</svg>

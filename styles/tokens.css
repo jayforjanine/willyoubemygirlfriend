@@ -1,0 +1,131 @@
+:root,
+[data-theme="twilight-rose"] {
+  --bg-deep: #0b0713;
+  --bg-mid: #150e24;
+  --bg-elevated: rgba(29, 19, 44, 0.72);
+  --bg-glass: rgba(34, 21, 50, 0.56);
+  --bg-card-front: linear-gradient(155deg, rgba(44, 26, 62, 0.92), rgba(22, 13, 35, 0.96));
+  --bg-card-back: linear-gradient(160deg, #fff8f2 0%, #f9ece4 100%);
+  --bg-parchment: linear-gradient(175deg, #fffaf5 0%, #fbf0e8 52%, #f6e6dc 100%);
+
+  --text-primary: #fff7f2;
+  --text-secondary: #dfd0d6;
+  --text-muted: #ab95a4;
+  --text-on-paper: #321d2b;
+  --text-on-paper-muted: #6e4e5f;
+
+  --accent-gold: #f5d393;
+  --accent-gold-strong: #e3b25d;
+  --accent-rose: #f4a4b8;
+  --accent-rose-deep: #d66889;
+  --accent-wax: #a62646;
+  --accent-wax-dark: #6d102a;
+
+  --border-soft: rgba(245, 211, 147, 0.2);
+  --border-strong: rgba(245, 211, 147, 0.48);
+  --glow-gold: rgba(245, 211, 147, 0.35);
+  --glow-rose: rgba(244, 164, 184, 0.32);
+
+  --nebula-1: rgba(164, 58, 108, 0.26);
+  --nebula-2: rgba(93, 62, 152, 0.28);
+  --nebula-3: rgba(224, 156, 98, 0.14);
+
+  --envelope-paper: linear-gradient(165deg, #fdf6ee 0%, #f5e6d8 100%);
+  --envelope-flap: linear-gradient(180deg, #fffaf5 0%, #f2dfd0 100%);
+  --envelope-pocket: linear-gradient(180deg, #f8ece0 0%, #edd9c8 100%);
+  --polaroid-paper: #fffaf5;
+  --polaroid-ink: #382230;
+}
+
+[data-theme="moonlit-garden"] {
+  --bg-deep: #061014;
+  --bg-mid: #0c1d24;
+  --bg-elevated: rgba(14, 34, 41, 0.74);
+  --bg-glass: rgba(17, 40, 48, 0.58);
+  --bg-card-front: linear-gradient(155deg, rgba(20, 48, 56, 0.92), rgba(9, 24, 30, 0.96));
+  --bg-card-back: linear-gradient(160deg, #f8fbf8 0%, #ebf3ee 100%);
+  --bg-parchment: linear-gradient(175deg, #fcfdf9 0%, #f2f6ee 55%, #e8efe4 100%);
+
+  --text-primary: #f5faf7;
+  --text-secondary: #cbe0d8;
+  --text-muted: #8ea9a1;
+  --text-on-paper: #192d29;
+  --text-on-paper-muted: #4c6862;
+
+  --accent-gold: #f3d999;
+  --accent-gold-strong: #dbb35e;
+  --accent-rose: #9fe0cf;
+  --accent-rose-deep: #5eb9a3;
+  --accent-wax: #9e384e;
+  --accent-wax-dark: #691b2d;
+
+  --border-soft: rgba(159, 224, 207, 0.22);
+  --border-strong: rgba(243, 217, 153, 0.48);
+  --glow-gold: rgba(243, 217, 153, 0.32);
+  --glow-rose: rgba(159, 224, 207, 0.28);
+
+  --nebula-1: rgba(54, 146, 134, 0.22);
+  --nebula-2: rgba(41, 82, 128, 0.26);
+  --nebula-3: rgba(226, 185, 112, 0.14);
+
+  --envelope-paper: linear-gradient(165deg, #fbfaf4 0%, #eef0e3 100%);
+  --envelope-flap: linear-gradient(180deg, #ffffff 0%, #e7eadb 100%);
+  --envelope-pocket: linear-gradient(180deg, #f4f5ec 0%, #e2e6d5 100%);
+  --polaroid-paper: #fbfcf8;
+  --polaroid-ink: #1e332f;
+}
+
+[data-theme="blush-ivory"] {
+  --bg-deep: #24131d;
+  --bg-mid: #351b2a;
+  --bg-elevated: rgba(58, 28, 45, 0.74);
+  --bg-glass: rgba(66, 33, 52, 0.56);
+  --bg-card-front: linear-gradient(155deg, rgba(78, 38, 60, 0.94), rgba(44, 19, 34, 0.96));
+  --bg-card-back: linear-gradient(160deg, #fff9f7 0%, #fdece9 100%);
+  --bg-parchment: linear-gradient(175deg, #fffaf8 0%, #fdeee9 55%, #fae3dc 100%);
+
+  --text-primary: #fff8f6;
+  --text-secondary: #f2d5da;
+  --text-muted: #c89ca8;
+  --text-on-paper: #3b1c29;
+  --text-on-paper-muted: #7a4b5d;
+
+  --accent-gold: #f9d8a7;
+  --accent-gold-strong: #e8b874;
+  --accent-rose: #ffb8c9;
+  --accent-rose-deep: #e87795;
+  --accent-wax: #b83354;
+  --accent-wax-dark: #7d1732;
+
+  --border-soft: rgba(255, 184, 201, 0.25);
+  --border-strong: rgba(249, 216, 167, 0.52);
+  --glow-gold: rgba(249, 216, 167, 0.35);
+  --glow-rose: rgba(255, 184, 201, 0.38);
+
+  --nebula-1: rgba(224, 96, 136, 0.26);
+  --nebula-2: rgba(154, 65, 118, 0.28);
+  --nebula-3: rgba(249, 193, 133, 0.16);
+
+  --envelope-paper: linear-gradient(165deg, #fff8f6 0%, #fae4de 100%);
+  --envelope-flap: linear-gradient(180deg, #fffcfa 0%, #f5dbd4 100%);
+  --envelope-pocket: linear-gradient(180deg, #fdf0ec 0%, #f1d3cb 100%);
+  --polaroid-paper: #fffaf8;
+  --polaroid-ink: #3c1f2b;
+}
+
+:root {
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-script: "Great Vibes", "Brush Script MT", cursive;
+  --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+
+  --shadow-soft: 0 18px 50px rgba(0, 0, 0, 0.38);
+  --shadow-luxe: 0 30px 90px rgba(0, 0, 0, 0.56);
+}

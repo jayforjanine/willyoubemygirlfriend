@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="twilight-rose">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personalize Your Love Website ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/base.css" />
+  <style>
+    .studio-wrap {
+      position: relative;
+      z-index: 6;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 5rem;
+    }
+    .studio-header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    .studio-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.9rem 1.15rem;
+      margin-bottom: 2rem;
+      border-radius: var(--radius-md);
+      background: rgba(18, 11, 29, 0.85);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-soft);
+    }
+    .studio-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+    }
+    .studio-toolbar .btn-luxe,
+    .studio-toolbar .btn-ghost {
+      padding: 0.65rem 1.15rem;
+      font-size: 0.86rem;
+    }
+    .studio-card {
+      background: var(--bg-glass);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 1.65rem;
+      margin-bottom: 1.5rem;
+      backdrop-filter: blur(14px);
+    }
+    .studio-card h2 {
+      font-family: var(--font-display);
+      font-size: 1.85rem;
+      margin: 0 0 0.35rem;
+    }
+    .studio-card p.desc {
+      margin: 0 0 1.25rem;
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+    }
+    .field-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      align-items: end;
+    }
+    @media (max-width: 680px) {
+      .field-grid { grid-template-columns: 1fr; }
+    }
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      margin-bottom: 1rem;
+    }
+    .field label {
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+      font-weight: 600;
+    }
+    .field input,
+    .field textarea,
+    .field select {
+      width: 100%;
+      padding: 0.78rem 0.95rem;
+      border-radius: 12px;
+      border: 1px solid var(--border-soft);
+      background: rgba(11, 7, 19, 0.7);
+      color: var(--text-primary);
+      font: inherit;
+      font-size: 0.95rem;
+    }
+    .field textarea {
+      min-height: 92px;
+      resize: vertical;
+    }
+    .sub-item {
+      padding: 1rem;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      margin-bottom: 0.9rem;
+    }
+    .sub-item-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 0.7rem;
+      font-weight: 600;
+      color: var(--accent-rose);
+    }
+    .photo-preview-row {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 0.75rem;
+    }
+    .photo-thumb {
+      width: 64px;
+      height: 80px;
+      border-radius: 8px;
+      object-fit: cover;
+      border: 1px solid var(--border-strong);
+      background: #140d20;
+    }
+    .status-toast {
+      font-size: 0.86rem;
+      color: var(--accent-gold);
+    }
+  </style>
+</head>
+<body>
+  <div class="studio-wrap">
+    <header class="studio-header">
+      <span class="eyebrow">Creator Studio · Private Setup</span>
+      <h1 class="chapter-title">Make Every Detail <em>Unmistakably Hers</em></h1>
+      <p class="chapter-subtitle">
+        Fill in her name, your name, your favorite photos, and your own words. Preview live, then download
+        <code>config.js</code> to replace the file in this folder (or copy a custom link when hosted).
+      </p>
+    </header>
+
+    <div class="studio-toolbar">
+      <span id="studio-status" class="status-toast">Ready to personalize</span>
+      <div class="studio-actions">
+        <button type="button" id="preview-btn" class="btn-luxe">Preview Live ✨</button>
+        <button type="button" id="download-config-btn" class="btn-ghost">Download config.js ↓</button>
+        <button type="button" id="copy-link-btn" class="btn-ghost">Copy Share Link 🔗</button>
+        <button type="button" id="reset-btn" class="btn-ghost">Reset Defaults</button>
+      </div>
+    </div>
+
+    <!-- 1. Basics & Theme -->
+    <section class="studio-card">
+      <h2>1. Names & Aesthetic Mood</h2>
+      <p class="desc">Her name appears on the wax-sealed envelope, the opening hero, the letter, the big question, and the keepsake certificate.</p>
+      <div class="field-grid">
+        <div class="field">
+          <label for="f-recipient">Her Name / Nickname</label>
+          <input id="f-recipient" type="text" placeholder="e.g. Sophia, Maya, My Sunshine" />
+        </div>
+        <div class="field">
+          <label for="f-sender">Your Name</label>
+          <input id="f-sender" type="text" placeholder="e.g. Alex" />
+        </div>
+        <div class="field">
+          <label for="f-theme">Color Theme</label>
+          <select id="f-theme">
+            <option value="twilight-rose">Twilight Rose & Champagne Gold</option>
+            <option value="moonlit-garden">Moonlit Enchanted Garden</option>
+            <option value="blush-ivory">Blush Rose & Warm Burgundy</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-date">Special Date (blank = today's date)</label>
+          <input id="f-date" type="text" placeholder="e.g. December 20, 2026" />
+        </div>
+      </div>
+      <div class="field">
+        <label for="f-hero-headline">Hero Headline</label>
+        <input id="f-hero-headline" type="text" />
+      </div>
+      <div class="field">
+        <label for="f-hero-sub">Hero Subtitle</label>
+        <textarea id="f-hero-sub"></textarea>
+      </div>
+    </section>
+
+    <!-- 2. Handwritten Letter -->
+    <section class="studio-card">
+      <h2>2. Your Love Letter</h2>
+      <p class="desc">Separate paragraphs with a blank line. Write from the heart—even two honest sentences mean everything.</p>
+      <div class="field">
+        <label for="f-letter-paragraphs">Letter Paragraphs</label>
+        <textarea id="f-letter-paragraphs" style="min-height: 200px;"></textarea>
+      </div>
+      <div class="field">
+        <label for="f-letter-closing">Closing Line</label>
+        <input id="f-letter-closing" type="text" />
+      </div>
+    </section>
+
+    <!-- 3. Constellation Stars -->
+    <section class="studio-card">
+      <h2>3. Six Constellation Stars</h2>
+      <p class="desc">Customize the six glowing stars she taps to uncover your memories or things you adore about her.</p>
+      <div id="stars-editor"></div>
+    </section>
+
+    <!-- 4. Polaroid Photos -->
+    <section class="studio-card">
+      <h2>4. Polaroid Snapshots (Optional Custom Photos)</h2>
+      <p class="desc">Keep the dreamy custom artwork or upload 4 of your own photos right here (automatically compressed cleanly for your downloaded config.js).</p>
+      <div id="gallery-editor"></div>
+    </section>
+
+    <!-- 5. Big Question -->
+    <section class="studio-card">
+      <h2>5. The Big Question & Celebration Message</h2>
+      <p class="desc">Customize the final question and the message shown when she clicks Yes.</p>
+      <div class="field-grid">
+        <div class="field">
+          <label for="f-question">Proposal Question</label>
+          <input id="f-question" type="text" />
+        </div>
+        <div class="field">
+          <label for="f-yes-btn">Yes Button Text</label>
+          <input id="f-yes-btn" type="text" />
+        </div>
+      </div>
+      <div class="field">
+        <label for="f-accepted-msg">Message After She Says Yes</label>
+        <textarea id="f-accepted-msg"></textarea>
+      </div>
+    </section>
+
+    <div class="studio-toolbar" style="margin-top: 1.5rem; margin-bottom: 0;">
+      <span class="status-toast">Finished customizing?</span>
+      <div class="studio-actions">
+        <button type="button" id="preview-btn-bottom" class="btn-luxe">Preview Live ✨</button>
+        <button type="button" id="download-config-btn-bottom" class="btn-ghost">Download config.js ↓</button>
+      </div>
+    </div>
+  </div>
+
+  <script defer src="config.js"></script>
+  <script defer src="scripts/personalize.js"></script>
+</body>
+</html>

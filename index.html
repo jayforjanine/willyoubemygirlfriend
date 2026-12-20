@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="twilight-rose">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Written in Starlight — Just For You ♥</title>
+  <meta name="description" content="A quiet little universe made just for you." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/base.css" />
+  <link rel="stylesheet" href="styles/chapters.css" />
+</head>
+<body class="envelope-locked">
+  <!-- Atmospheric Canvases -->
+  <canvas id="celestial-canvas" aria-hidden="true"></canvas>
+  <canvas id="stardust-canvas" aria-hidden="true"></canvas>
+  <canvas id="celebration-canvas" aria-hidden="true"></canvas>
+
+  <!-- Floating Music Pill -->
+  <div class="top-controls">
+    <button
+      type="button"
+      id="audio-toggle-btn"
+      class="audio-pill"
+      aria-pressed="false"
+      aria-label="Toggle romantic background music"
+    >
+      <span class="audio-bars" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </span>
+      <span id="audio-toggle-label">Play Music</span>
+    </button>
+  </div>
+
+  <!-- Right-Edge Chapter Progress Rail -->
+  <nav id="chapter-rail" class="chapter-rail" aria-label="Story chapters">
+    <button type="button" class="rail-dot is-active" data-target="chapter-hero" data-label="Starlight" aria-label="Chapter 1: Starlight"></button>
+    <button type="button" class="rail-dot" data-target="chapter-constellation" data-label="Constellation" aria-label="Chapter 2: Constellation"></button>
+    <button type="button" class="rail-dot" data-target="chapter-gallery" data-label="Moments" aria-label="Chapter 3: Moments"></button>
+    <button type="button" class="rail-dot" data-target="chapter-reasons" data-label="Reasons" aria-label="Chapter 4: Reasons"></button>
+    <button type="button" class="rail-dot" data-target="chapter-lanterns" data-label="Lanterns" aria-label="Chapter 5: Wish Lanterns"></button>
+    <button type="button" class="rail-dot" data-target="chapter-letter" data-label="Letter" aria-label="Chapter 6: Love Letter"></button>
+    <button type="button" class="rail-dot" data-target="chapter-proposal" data-label="For You" aria-label="Chapter 7: The Question"></button>
+  </nav>
+
+  <!-- ACT 0: WAX-SEALED ENVELOPE OPENING CURTAIN -->
+  <div id="envelope-curtain" class="envelope-curtain" role="dialog" aria-modal="true" aria-labelledby="envelope-to">
+    <div class="envelope-kicker">✦ &nbsp; A Private Letter Awaits &nbsp; ✦</div>
+
+    <div class="envelope-stage">
+      <div class="envelope-box">
+        <div class="envelope-letter-peek">
+          <span id="envelope-peek-name">Just for you</span>
+          <small>Open slowly · Read with your heart</small>
+        </div>
+
+        <div class="envelope-pocket"></div>
+
+        <div class="envelope-address">
+          <div id="envelope-to" class="envelope-to">For someone unforgettable</div>
+          <div id="envelope-sub" class="envelope-sub">A quiet little universe, written just for you</div>
+        </div>
+
+        <div class="envelope-flap">
+          <div class="envelope-flap-shape"></div>
+        </div>
+
+        <button
+          type="button"
+          id="wax-seal-btn"
+          class="wax-seal-btn"
+          aria-label="Break wax seal to open your letter"
+        >
+          <span id="wax-seal-monogram" class="wax-seal-monogram">♥</span>
+        </button>
+      </div>
+    </div>
+
+    <p id="envelope-hint" class="envelope-hint">Tap the wax seal to break it open</p>
+  </div>
+
+  <!-- MAIN STORY SHELL -->
+  <main id="story-shell" class="story-shell">
+    <!-- ACT I: HERO SANCTUARY -->
+    <section id="chapter-hero" class="chapter hero-chapter" data-chapter>
+      <div class="hero-moon-halo" aria-hidden="true">
+        <div class="hero-moon-ring"></div>
+        <svg class="hero-moon-svg" viewBox="0 0 100 100">
+          <defs>
+            <linearGradient id="moonFill" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#fff8e8" />
+              <stop offset="55%" stop-color="#f5d393" />
+              <stop offset="100%" stop-color="#f4a4b8" />
+            </linearGradient>
+          </defs>
+          <path d="M62 18 A32 32 0 1 0 82 68 A25 25 0 1 1 62 18 Z" fill="url(#moonFill)" />
+          <path d="M71 26 L73 33 L80 35 L73 37 L71 44 L69 37 L62 35 L69 33 Z" fill="#fff7e2" />
+          <circle cx="80" cy="48" r="2.2" fill="#f4a4b8" />
+        </svg>
+      </div>
+
+      <span id="hero-eyebrow" class="eyebrow">Chapter I · Written in Starlight</span>
+      <h1 id="hero-headline" class="hero-headline">
+        Every ordinary moment turns into my favorite memory with you.
+      </h1>
+      <p id="hero-subtitle" class="hero-subtitle"></p>
+
+      <a href="#chapter-constellation" class="hero-scroll-cue">
+        <span id="hero-scroll-text">Scroll gently through our story</span>
+        <span class="scroll-stem" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <div class="chapter-divider" aria-hidden="true"><span></span>✦<span></span></div>
+
+    <!-- ACT II: INTERACTIVE CONSTELLATION MAP -->
+    <section id="chapter-constellation" class="chapter" data-chapter>
+      <header class="chapter-header reveal-up">
+        <span id="constellation-eyebrow" class="eyebrow">Chapter II</span>
+        <h2 id="constellation-title" class="chapter-title">Six Little Stars, All About You</h2>
+        <p id="constellation-subtitle" class="chapter-subtitle"></p>
+      </header>
+
+      <div class="constellation-layout reveal-up">
+        <div class="constellation-sky-card">
+          <svg
+            id="constellation-svg"
+            class="constellation-svg"
+            viewBox="0 0 800 470"
+            aria-label="Interactive heart constellation map"
+          ></svg>
+          <div class="constellation-progress">
+            <span>Tap every star to complete the constellation</span>
+            <strong id="constellation-count">1 of 6 stars lit</strong>
+          </div>
+        </div>
+
+        <aside class="constellation-detail-card" aria-live="polite">
+          <div>
+            <div id="star-detail-tag" class="star-detail-tag"></div>
+            <h3 id="star-detail-title" class="star-detail-title"></h3>
+            <p id="star-detail-note" class="star-detail-note"></p>
+
+            <div id="constellation-unlocked" class="constellation-unlocked">
+              <strong id="constellation-complete-title">Every star is lit ✨</strong>
+              <p id="constellation-complete-msg"></p>
+            </div>
+          </div>
+
+          <div class="star-detail-nav">
+            <button type="button" id="star-prev-btn" class="btn-ghost">← Previous Star</button>
+            <button type="button" id="star-next-btn" class="btn-ghost">Next Star →</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <div class="chapter-divider" aria-hidden="true"><span></span>❀<span></span></div>
+
+    <!-- ACT III: POLAROID MEMORY GALLERY -->
+    <section id="chapter-gallery" class="chapter" data-chapter>
+      <header class="chapter-header reveal-up">
+        <span id="gallery-eyebrow" class="eyebrow">Chapter III</span>
+        <h2 id="gallery-title" class="chapter-title">Snapshots of How You Feel to Me</h2>
+        <p id="gallery-subtitle" class="chapter-subtitle"></p>
+      </header>
+
+      <div id="polaroid-grid" class="polaroid-grid reveal-up"></div>
+    </section>
+
+    <div class="chapter-divider" aria-hidden="true"><span></span>☾<span></span></div>
+
+    <!-- ACT IV: 3D FLIPPING KEEPSAKE CARDS -->
+    <section id="chapter-reasons" class="chapter" data-chapter>
+      <header class="chapter-header reveal-up">
+        <span id="reasons-eyebrow" class="eyebrow">Chapter IV</span>
+        <h2 id="reasons-title" class="chapter-title">Six Honest Reasons My Heart Chose You</h2>
+        <p id="reasons-subtitle" class="chapter-subtitle"></p>
+      </header>
+
+      <div id="flip-grid" class="flip-grid reveal-up"></div>
+
+      <div class="flip-actions reveal-up">
+        <button type="button" id="flip-all-btn" class="btn-ghost">Turn All Cards Over ✨</button>
+      </div>
+    </section>
+
+    <div class="chapter-divider" aria-hidden="true"><span></span>✧<span></span></div>
+
+    <!-- ACT V: GLOWING WISH LANTERNS SKY -->
+    <section id="chapter-lanterns" class="chapter" data-chapter>
+      <header class="chapter-header reveal-up">
+        <span id="lanterns-eyebrow" class="eyebrow">Chapter V</span>
+        <h2 id="lanterns-title" class="chapter-title">Light a Lantern for What Comes Next</h2>
+        <p id="lanterns-subtitle" class="chapter-subtitle"></p>
+      </header>
+
+      <div id="lantern-stage" class="lantern-stage reveal-up" aria-label="Interactive wish lantern night sky">
+        <div class="lantern-sky-horizon" aria-hidden="true"></div>
+        <div class="lantern-overlay-ui">
+          <button type="button" id="launch-lantern-btn" class="btn-luxe">Release a Wish Lantern 🏮</button>
+          <div id="lantern-counter" class="lantern-counter">Tap above or press the button to light the sky</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="chapter-divider" aria-hidden="true"><span></span>♥<span></span></div>
+
+    <!-- ACT VI: THE HANDWRITTEN LOVE LETTER -->
+    <section id="chapter-letter" class="chapter" data-chapter>
+      <header class="chapter-header reveal-up">
+        <span id="letter-eyebrow" class="eyebrow">Chapter VI</span>
+        <h2 class="chapter-title">Words I Wanted You to Keep Forever</h2>
+      </header>
+
+      <article class="letter-sheet reveal-up">
+        <div class="letter-ornament" aria-hidden="true">✦ ♥ ✦</div>
+        <h3 id="letter-salutation" class="letter-salutation"></h3>
+        <div id="letter-body" class="letter-body"></div>
+        <div id="letter-closing" class="letter-closing"></div>
+        <div id="letter-signature" class="letter-signature"></div>
+      </article>
+    </section>
+
+    <!-- ACT VII: THE BIG PROPOSAL & KEEPSAKE FINALE -->
+    <section id="chapter-proposal" class="chapter proposal-chapter" data-chapter>
+      <div class="proposal-sanctuary reveal-up">
+        <div id="proposal-ask-view" class="proposal-ask-view">
+          <span id="proposal-eyebrow" class="eyebrow">The Final Page</span>
+          <p id="proposal-preface" class="proposal-preface"></p>
+          <h2 id="proposal-question" class="proposal-question">Will you be my girlfriend?</h2>
+          <p id="proposal-subtext" class="proposal-subtext"></p>
+
+          <div class="proposal-buttons">
+            <button type="button" id="yes-btn" class="btn-luxe btn-yes">Yes, I'd love to ♥</button>
+            <button type="button" id="no-btn" class="btn-no">Hmm, let me think...</button>
+          </div>
+          <div id="no-playful-bubble" class="no-playful-bubble" aria-live="polite"></div>
+        </div>
+
+        <div id="accepted-view" class="accepted-view" aria-live="polite">
+          <span id="accepted-eyebrow" class="eyebrow">Chapter One Begins Today</span>
+          <h2 id="accepted-headline" class="proposal-question">She Said Yes!</h2>
+          <p id="accepted-message" class="proposal-subtext"></p>
+
+          <div class="keepsake-certificate">
+            <div id="keepsake-title" class="keepsake-tag">Official Beginning</div>
+            <div id="keepsake-names" class="keepsake-names"></div>
+            <div id="keepsake-date" class="keepsake-date"></div>
+            <div id="keepsake-tagline" class="keepsake-tagline"></div>
+          </div>
+
+          <div class="accepted-actions">
+            <button type="button" id="save-keepsake-btn" class="btn-luxe">Save Our Keepsake Card ↓</button>
+            <button type="button" id="replay-fireworks-btn" class="btn-ghost">Replay Fireworks ✨</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      Crafted slowly, softly, and completely for you ♥
+    </footer>
+  </main>
+
+  <!-- Polaroid Lightbox Dialog -->
+  <div id="lightbox-backdrop" class="lightbox-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-dialog">
+      <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close photo view">✕</button>
+      <div class="lightbox-photo">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+      <div class="lightbox-copy">
+        <span id="lightbox-date" class="eyebrow"></span>
+        <h3 id="lightbox-title"></h3>
+        <p id="lightbox-story"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts loaded sequentially without ES-module CORS issues so file:// also works cleanly -->
+  <script defer src="config.js"></script>
+  <script defer src="scripts/config-loader.js"></script>
+  <script defer src="scripts/audio.js"></script>
+  <script defer src="scripts/canvases.js"></script>
+  <script defer src="scripts/keepsake-export.js"></script>
+  <script defer src="scripts/main.js"></script>
+</body>
+</html>
